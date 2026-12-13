@@ -1,0 +1,44 @@
+{
+  "frozen_on": "2026-12-13",
+  "implementation_sha256": "5a27e7129f281a2020817e63941202edfe24be5340a7f8ad1f86d645e94ee4a8",
+  "inputs": {
+    "claude_sensitivity": {
+      "path": "data/processed/sensitivity_food_predictions.csv",
+      "sha256": "916323dd1f831df910086ec22f41c8796fc80beb5c0145b3a9df7322bcb73462"
+    },
+    "confirmation": {
+      "path": "data/processed/claude_oof_predictions.csv",
+      "sha256": "7fa074c324e5efef0a49a00e0eeb3f4a21cf23de90b47f42b8188c8f83035a28"
+    },
+    "lead": {
+      "path": "chatgpt/results/oof_without_neighbors.csv",
+      "sha256": "6f36b767c94d9ac78b87a2c8f176ec34669b3eb43ce118f37053b3ced652ea84"
+    },
+    "lead_no_food": {
+      "path": "chatgpt/food_lodging_sensitivity/oof_no_food_without_neighbors.csv",
+      "sha256": "3b039683dfbf5b3ae16bd4f669667a30edb4525d6bd48118526e3ea86319559c"
+    },
+    "model_table": {
+      "path": "data/processed/zcta_model_table.csv",
+      "sha256": "2a42a5c7af0ee329b572a185ce6d38faa62bffbf968a449d5ce55720aeb87103"
+    },
+    "state_folds": {
+      "path": "data/processed/state_folds.csv",
+      "sha256": "ae33be8369241253c546af532a052c6e932f5cc9dda354a80af94ddcba26dafa"
+    }
+  },
+  "outputs": {
+    "all_eligible.csv": "4f0094fbe10c3e7b600422098f5c3a65cbc462e56627cc74280666fe3d9874fd",
+    "priority_1.csv": "7c1e240973d49cfcf9c6704ce3ba2baf62a70b730c8f348049b7a85b3ce6eabd",
+    "priority_1_first25.csv": "336f2c62193d0936abe0598a7be67f705a75134353bb0581a99ce80cc68a9079",
+    "priority_2.csv": "cb471f4c5cdb8e813c29071e0b3d2432a126cf92071e9de2cf0dc2e12fbc16c0",
+    "priority_3.csv": "8a0f3feb6ffa06a707a9d3dccc676f81aea66549677054030f33f542dd0f8bf5",
+    "summary.json": "5d71805f5609341bd3dc2a29985695e11a591f486df4028aa9b473ceafbaa350"
+  },
+  "report": {
+    "path": "TIER_RESULTS_V1.md",
+    "sha256": "02823909d68b005eedc7b7408a22fbc19f12278be9f6fb02f68221f9c500c0e2"
+  },
+  "rules_config_sha256": "4e60c39c9d32da39e9e26d7be4df2ef5106aceca866e5040533f8771a28366ff",
+  "version": "1.0.0"
+}

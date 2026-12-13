@@ -1,0 +1,83 @@
+{
+  "eligible_zctas": 29901,
+  "first_review_batch_size": 25,
+  "first_review_batch_zctas": [
+    "85204",
+    "85008",
+    "08701",
+    "11746",
+    "21703",
+    "92683",
+    "77074",
+    "85705",
+    "92407",
+    "30060",
+    "11219",
+    "06810",
+    "85365",
+    "88011",
+    "95112",
+    "59718",
+    "89074",
+    "37042",
+    "32825",
+    "95407",
+    "33610",
+    "84790",
+    "55904",
+    "92672",
+    "10314"
+  ],
+  "flags_change_priority": false,
+  "frozen_on": "2026-12-13",
+  "inventory_check": "not_checked for every row",
+  "priority_counts": {
+    "P1": 93,
+    "P2": 417,
+    "P3": 78,
+    "below_screen_cutoff": 29313
+  },
+  "probability_gates_used": false,
+  "readiness": "not_assessed for every row",
+  "recorded_stores": 13719,
+  "review_counts": {
+    "P1": {
+      "format_inputs_missing": 0,
+      "format_review": 5,
+      "installation_review": 7,
+      "nearby_supply_review": 84,
+      "population_quality_review": 0,
+      "sensitivity_shift_review": 8,
+      "stale_jobs_review": 0
+    },
+    "P2": {
+      "format_inputs_missing": 0,
+      "format_review": 16,
+      "installation_review": 19,
+      "nearby_supply_review": 347,
+      "population_quality_review": 0,
+      "sensitivity_shift_review": 14,
+      "stale_jobs_review": 6
+    },
+    "P3": {
+      "format_inputs_missing": 0,
+      "format_review": 7,
+      "installation_review": 3,
+      "nearby_supply_review": 67,
+      "population_quality_review": 0,
+      "sensitivity_shift_review": 1,
+      "stale_jobs_review": 3
+    },
+    "below_screen_cutoff": {
+      "format_inputs_missing": 65,
+      "format_review": 1068,
+      "installation_review": 538,
+      "nearby_supply_review": 7422,
+      "population_quality_review": 1502,
+      "sensitivity_shift_review": 196,
+      "stale_jobs_review": 1081
+    }
+  },
+  "status": "frozen",
+  "version": "1.0.0"
+}

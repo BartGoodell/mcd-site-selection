@@ -1,0 +1,106 @@
+{
+  "approved_by": "Bart Goodell",
+  "approved_snapshot_counts": {
+    "P1": 93,
+    "P2": 417,
+    "P3": 78,
+    "below_screen_cutoff": 29313
+  },
+  "eligible_zctas": 29901,
+  "first_review_batch_size": 25,
+  "frozen_on": "2026-12-13",
+  "inputs": {
+    "claude_sensitivity": {
+      "path": "data/processed/sensitivity_food_predictions.csv",
+      "sha256": "916323dd1f831df910086ec22f41c8796fc80beb5c0145b3a9df7322bcb73462"
+    },
+    "confirmation": {
+      "path": "data/processed/claude_oof_predictions.csv",
+      "sha256": "7fa074c324e5efef0a49a00e0eeb3f4a21cf23de90b47f42b8188c8f83035a28"
+    },
+    "lead": {
+      "path": "chatgpt/results/oof_without_neighbors.csv",
+      "sha256": "6f36b767c94d9ac78b87a2c8f176ec34669b3eb43ce118f37053b3ced652ea84"
+    },
+    "lead_no_food": {
+      "path": "chatgpt/food_lodging_sensitivity/oof_no_food_without_neighbors.csv",
+      "sha256": "3b039683dfbf5b3ae16bd4f669667a30edb4525d6bd48118526e3ea86319559c"
+    },
+    "model_table": {
+      "path": "data/processed/zcta_model_table.csv",
+      "sha256": "2a42a5c7af0ee329b572a185ce6d38faa62bffbf968a449d5ce55720aeb87103"
+    },
+    "state_folds": {
+      "path": "data/processed/state_folds.csv",
+      "sha256": "ae33be8369241253c546af532a052c6e932f5cc9dda354a80af94ddcba26dafa"
+    }
+  },
+  "interpretation": "Operational investigation priorities, not opening recommendations or probabilities of profitability.",
+  "models": {
+    "claude_expanded": {
+      "column": "pred_no_mcd_staff",
+      "description": "Claude food/lodging, total jobs, and jobs per resident removal",
+      "input": "claude_sensitivity"
+    },
+    "claude_no_food": {
+      "column": "pred_no_food",
+      "description": "Claude jobs_food_lodging removal",
+      "input": "claude_sensitivity"
+    },
+    "confirmation": {
+      "column": "pred_gbm_no_nbr",
+      "description": "Claude original no-neighbor OOF model",
+      "input": "confirmation"
+    },
+    "lead": {
+      "column": "pred",
+      "description": "ChatGPT original nested-selected no-neighbor OOF model",
+      "input": "lead"
+    },
+    "lead_no_food": {
+      "column": "pred",
+      "description": "ChatGPT nested-reselected jobs_food_lodging removal",
+      "input": "lead_no_food"
+    }
+  },
+  "priority_rules": {
+    "P1": {
+      "confirmation_gap_min": 1.5,
+      "lead_gap_min": 1.5,
+      "sensitivity_gap_floor_min": 1.0
+    },
+    "P2": {
+      "confirmation_gap_min": 1.0,
+      "exclude_P1": true,
+      "lead_gap_min": 1.0,
+      "sensitivity_gap_floor_min": 0.5
+    },
+    "P3": {
+      "exclude_P1_P2": true,
+      "lead_gap_min": 1.0
+    }
+  },
+  "probability_gates_used": false,
+  "ranking": [
+    "priority ascending",
+    "lead_gap descending",
+    "sensitivity_gap_floor descending",
+    "ZCTA ascending"
+  ],
+  "review_rules": {
+    "flags_change_priority": false,
+    "format_car_commute_share_below": 0.5,
+    "format_density_min": 20000,
+    "format_logic": "OR",
+    "format_missing_status": "not_assessed",
+    "nearby_other_zcta_store_count_min": 1,
+    "population_missing_triggers_review": true,
+    "population_moe_ratio_above": 0.5,
+    "sensitivity_shift_min": 0.5
+  },
+  "source_snapshot_commit": "765f3d046ec2175eb3f01ad03d0c1a5e4ef09aa0",
+  "status": "frozen",
+  "unknown_inventory_status": "not_checked",
+  "unknown_readiness": "not_assessed",
+  "version": "1.0.0"
+}

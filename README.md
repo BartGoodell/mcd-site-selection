@@ -1,6 +1,6 @@
 # Finding gaps in the McDonald's U.S. network with public data
 
-> **Draft.** The analysis is complete and reproducible. The opportunity tiers are **provisional**: their rules are still under review (see [Status](#status)).
+> **Opportunity priority rules v1 are frozen.** [Read the rules](TIER_RULES_V1.md) and [final lists](TIER_RESULTS_V1.md): 93 P1, 417 P2, and 78 P3 markets. Inventory and site readiness remain unassessed.
 
 A national screen of 29,901 U.S. ZIP code areas (ZCTAs) for places whose daytime traffic, roads and demographics look like areas that usually support McDonald's restaurants, but that have fewer restaurants than expected. The output is a **shortlist for a site team to investigate**, not a verdict on any property.
 
@@ -60,10 +60,27 @@ then run, in order: `flag_stores.py`, `assign_zcta.py`, `pull_acs.py`, `pull_lod
 
 ChatGPT's work reproduces from inside `chatgpt/`; see [chatgpt/REPRODUCING.md](chatgpt/REPRODUCING.md).
 
+## Frozen opportunity lists
+
+- [Approved version 1 rules](TIER_RULES_V1.md)
+- [Results, review workload, and first 25 P1 markets](TIER_RESULTS_V1.md)
+- [Machine-readable policy](config/tier_rules_v1.json)
+- [P1 list](data/processed/tiers_v1/priority_1.csv), [P2 list](data/processed/tiers_v1/priority_2.csv), [P3 list](data/processed/tiers_v1/priority_3.csv), and [all eligible areas](data/processed/tiers_v1/all_eligible.csv)
+
+Reproduce these lists without training models or installing dependencies:
+
+```bash
+python src/build_tiers_v1.py
+python src/build_tiers_v1.py --verify
+python -m unittest discover -s tests -v
+```
+
+The 93 P1 markets are an investigation pool, not 93 opening recommendations. All inventory checks are initially `not_checked` and readiness is `not_assessed`. Market names were examined before rule approval; these are reviewed rules frozen for this screening pass.
+
 ## Status
 - **Done:** data pipeline, baseline, models, restaurant-employment sensitivity, calibration check, two-way re-scoring between Claude and ChatGPT.
-- **Provisional:** opportunity tiers. Planned inputs: gap size, agreement across both AIs' models, the sensitivity result, and review flags (military installation, noisy population estimate, stale jobs data, possible missing store, urban format), with observed frequencies as context, not confidence gates. Market names have already been examined, so the final cutoffs will be documented as reviewed rules frozen for the next screening pass.
-- **Next:** agree on the tier rules, then verify the shortlist (official store locator, nearest-store distance, drive-thru feasibility), and add highway traffic volumes (FHWA HPMS AADT).
+- **Frozen:** opportunity priority rules v1.0.0, using ChatGPT's no-neighbor model as lead, Claude confirmation, and reduced-employment sensitivity support. Priority is separate from review flags. See [rules](TIER_RULES_V1.md) and [final lists](TIER_RESULTS_V1.md).
+- **Next:** validate the first 25 P1 markets against the official store inventory, cross-boundary supply, access, and format constraints. Property and financial diligence follow; measured highway traffic volumes remain future work.
 
 ## Data and attribution
 - Store locations: [SimpleMaps U.S. McDonald's Locations](https://simplemaps.com/data/business/mcdonalds), Basic version, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Included as `data/raw/mcdonalds.csv`.

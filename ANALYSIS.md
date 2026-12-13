@@ -126,8 +126,12 @@ A natural way to rank gaps is a Poisson tail probability: "if this area's expect
 - **Store list:** free SimpleMaps data. The count matches the 10-K, but individual locations on the shortlist should be checked against McDonald's official locator.
 - **Highways:** roads TIGER classes as secondary (e.g. CA-58 at Tehachapi) are not counted as primary highways. Traffic volumes (AADT) are not yet included.
 
+## Frozen opportunity priorities — version 1
+
+The user approved and froze the tier specification on December 13, 2026. [TIER_RULES_V1.md](TIER_RULES_V1.md) is the controlling policy; [TIER_RESULTS_V1.md](TIER_RESULTS_V1.md) links the final lists and first review batch. The underlying model inputs and out-of-fold predictions are unchanged. All inventory/readiness fields remain unassessed pending market validation. Historical top-20/model comparisons above remain exploratory analysis rather than the frozen priority list.
+
 ## Next steps
-1. Agree on versioned tier rules (gap size, agreement across both AIs' models, the restaurant-employment sensitivity, review flags; observed frequencies as context only). Because market names have already been examined, these will be documented as reviewed rules frozen for the next screening pass, not rules chosen before seeing results. **Tiers are provisional until then.**
+1. **Completed December 13, 2026:** [priority rules v1.0.0](TIER_RULES_V1.md) are approved and frozen. ChatGPT's no-neighbor model leads; Claude and reduced-employment variants provide support. [Final lists](TIER_RESULTS_V1.md) contain 93 P1, 417 P2, and 78 P3 markets. Flags do not change priority. These are reviewed rules adopted after examining markets, not preregistered thresholds.
 2. Verify the shortlist: official store locator, nearest-store distance, drive-thru feasibility.
 3. Add highway traffic volumes (FHWA HPMS AADT), the most real-estate-like public data available.
 

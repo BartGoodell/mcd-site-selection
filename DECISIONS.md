@@ -195,3 +195,18 @@ ChatGPT's files: external/chatgpt_round5/ (code model_round5.py, results/). Clau
 - After dropping PR: 13,766 stores.
 - First keyword pass for special venues gave false positives: "Airport" street names (Powers & Airport), Fort Collins matched "FT", Santa Fe matched "TA", "Gate"/"Terminal" matched Golden Gate, Gate City, Atlantic Terminal. Tightened patterns require an airport name plus terminal/concourse.
 - **8 of the 24 airport stores are O'Hare terminals** ("CHGO-DOM TERM #1 CONC. B", etc.). The 2020 analysis found the highest-count ZIP (8 stores) was Chicago including O'Hare: likely these terminal stores.
+
+
+## Approved and frozen: opportunity priority rules v1.0.0 (2026-12-13)
+
+Bart approved the displayed version 1 draft and requested final lists and publication. This section supersedes older placeholder tier rules and provisional statuses above; historical entries are retained.
+
+- Lead: ChatGPT original no-neighbor OOF predictions. Confirmation: Claude original no-neighbor predictions. Sensitivity floor: minimum gap across ChatGPT no-food, Claude no-food, and Claude expanded restaurant-employment removal.
+- P1: lead and confirmation gaps each >= 1.5; sensitivity floor >= 1.0. P2: not P1, lead/confirmation each >= 1.0 and sensitivity floor >= 0.5. P3: remaining lead gaps >= 1.0. Other areas stay below the current screening cutoff.
+- Approved-snapshot counts: 93 P1; 417 P2; 78 P3; 29,313 below cutoff, totaling 29,901 eligible areas.
+- Priority is separate from nearby supply, installation access, population uncertainty, stale jobs, format/access, and sensitivity-shift reviews. No flag demotes a market.
+- Format/access trigger: density >= 20,000 OR car-commute share < 0.50, with missing inputs separately unassessed. Population review: MOE/pop > 0.50 or missing. Material within-model sensitivity shift: absolute prediction change >= 0.5 stores.
+- Rank within priority by lead gap descending, sensitivity floor descending, and ZCTA ascending. First review batch: top 25 P1; do not tune thresholds to force a list size.
+- No probability/confidence/luck gates. All inventory checks start not_checked and readiness not_assessed; no field validation or opening feasibility is inferred.
+- Frozen policy, input hashes, deterministic generation, boundary tests, results, and output fingerprints are committed together. Version tag: tiers-v1.0.0. Subsequent changes require a versioned update and comparison.
+- Policy: [TIER_RULES_V1.md](TIER_RULES_V1.md). Results: [TIER_RESULTS_V1.md](TIER_RESULTS_V1.md). Model/data input files and the preserved ChatGPT snapshot are unchanged.
