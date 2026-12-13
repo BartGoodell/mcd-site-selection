@@ -1,0 +1,15 @@
+{
+  "change": "remove only jobs_food_lodging; repeat original five-candidate, four-way inner state CV inside each frozen outer fold",
+  "fixed_settings_control": "also refit original per-fold settings after removal, to separate feature removal from retuning",
+  "remaining_endogeneity": "jobs_total and jobs_per_resident still include food/lodging employment; this is a single-feature sensitivity, not proof of eliminating all restaurant employment or reverse causation",
+  "comparison_limit": "reusing the established outer folds for a new sensitivity is exploratory; do not treat the best post-review score as a fresh blind-test result",
+  "probability_limit": "count predictions and Poisson tails do not estimate probability of a viable or profitable opening, or probability the gap is due to luck",
+  "tier_limit": "no opportunity thresholds or tiers are assigned or frozen by this run",
+  "claude_code_review": "Explicit feature lists exclude target/IDs/fold; imputation and scaling occur in outer-training pipelines. HistGradientBoosting internal stopping uses outer-training data. Fixed hyperparameters have no outer-fold search in supplied code. GLM coefficient explanations are not explanations of the boosted model. The stale-jobs subsection only rescored fresh rows; it did not refit without stale training states. CSV re-scoring does not prove the supplied code generated the supplied files; this run does not reproduce Claude training.",
+  "source_sha256": {
+    "model_round5.py": "9b88447915c9a0b386919951c7fa0a407b94e04088727cca7b23b98c386fb8cd",
+    "claude_model_full.py": "e84d48623bda6644527a8f03bcafcef4926d671fa146685e976d6c6497d25203",
+    "table": "2a42a5c7af0ee329b572a185ce6d38faa62bffbf968a449d5ce55720aeb87103",
+    "folds": "ae33be8369241253c546af532a052c6e932f5cc9dda354a80af94ddcba26dafa"
+  }
+}

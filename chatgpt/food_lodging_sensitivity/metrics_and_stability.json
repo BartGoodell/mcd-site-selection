@@ -1,0 +1,330 @@
+{
+  "without_neighbors": {
+    "original": {
+      "mean_poisson_deviance": 0.28088808284066896,
+      "mae": 0.22739608838886302,
+      "spearman": 0.7635974872900358,
+      "pr_auc_has_store": 0.9219885197491703,
+      "pr_auc_trapezoidal": 0.9219840322482138,
+      "mean_actual": 0.45881408648540184,
+      "mean_pred": 0.4581509561893959,
+      "n": 29901
+    },
+    "no_food_original_settings": {
+      "mean_poisson_deviance": 0.30213373701866125,
+      "mae": 0.2381634732254779,
+      "spearman": 0.7569704259172582,
+      "pr_auc_has_store": 0.9129439452933514,
+      "pr_auc_trapezoidal": 0.9129104545165656,
+      "mean_actual": 0.45881408648540184,
+      "mean_pred": 0.4585001262416175,
+      "n": 29901
+    },
+    "no_food_nested_reselected": {
+      "mean_poisson_deviance": 0.3019281687257352,
+      "mae": 0.23851038672876315,
+      "spearman": 0.7569675454005474,
+      "pr_auc_has_store": 0.9130578914981999,
+      "pr_auc_trapezoidal": 0.9130244981352278,
+      "mean_actual": 0.45881408648540184,
+      "mean_pred": 0.458286008095712,
+      "n": 29901
+    },
+    "by_fold": {
+      "0": {
+        "original": {
+          "mean_poisson_deviance": 0.3145309814034364,
+          "mae": 0.253641472219938,
+          "spearman": 0.7695558196473992,
+          "pr_auc_has_store": 0.9180900785990678,
+          "pr_auc_trapezoidal": 0.9180596038550368,
+          "mean_actual": 0.4883271897489907,
+          "mean_pred": 0.4917617826047052,
+          "n": 5697
+        },
+        "no_food": {
+          "mean_poisson_deviance": 0.3380420224154285,
+          "mae": 0.2658832759260324,
+          "spearman": 0.7609432417437408,
+          "pr_auc_has_store": 0.9092688705067847,
+          "pr_auc_trapezoidal": 0.9092332478204973,
+          "mean_actual": 0.4883271897489907,
+          "mean_pred": 0.4967295198827554,
+          "n": 5697
+        }
+      },
+      "1": {
+        "original": {
+          "mean_poisson_deviance": 0.32058439048620374,
+          "mae": 0.2524358566281699,
+          "spearman": 0.7709122444495817,
+          "pr_auc_has_store": 0.91319839686786,
+          "pr_auc_trapezoidal": 0.9131734699533055,
+          "mean_actual": 0.4962335216572505,
+          "mean_pred": 0.507159572685076,
+          "n": 7434
+        },
+        "no_food": {
+          "mean_poisson_deviance": 0.34087261663638563,
+          "mae": 0.2628942257613295,
+          "spearman": 0.7635472154599453,
+          "pr_auc_has_store": 0.9033655708712383,
+          "pr_auc_trapezoidal": 0.9031458661824671,
+          "mean_actual": 0.4962335216572505,
+          "mean_pred": 0.50351970318937,
+          "n": 7434
+        }
+      },
+      "2": {
+        "original": {
+          "mean_poisson_deviance": 0.2213310218610373,
+          "mae": 0.1941670750141158,
+          "spearman": 0.7795191503182877,
+          "pr_auc_has_store": 0.9485462543253076,
+          "pr_auc_trapezoidal": 0.948545654290198,
+          "mean_actual": 0.453695836873407,
+          "mean_pred": 0.43646919654177996,
+          "n": 5885
+        },
+        "no_food": {
+          "mean_poisson_deviance": 0.24955070853586836,
+          "mae": 0.20850253488032447,
+          "spearman": 0.7670427582128398,
+          "pr_auc_has_store": 0.9390057007579833,
+          "pr_auc_trapezoidal": 0.9389734547097359,
+          "mean_actual": 0.453695836873407,
+          "mean_pred": 0.43474459705034857,
+          "n": 5885
+        }
+      },
+      "3": {
+        "original": {
+          "mean_poisson_deviance": 0.2563118198972155,
+          "mae": 0.18803795335637666,
+          "spearman": 0.7023532330291228,
+          "pr_auc_has_store": 0.894113142885276,
+          "pr_auc_trapezoidal": 0.8940581325774096,
+          "mean_actual": 0.3402356301320957,
+          "mean_pred": 0.3546681755939684,
+          "n": 5602
+        },
+        "no_food": {
+          "mean_poisson_deviance": 0.27418020008028937,
+          "mae": 0.1975213558422075,
+          "spearman": 0.6966211164752468,
+          "pr_auc_has_store": 0.8859388310820548,
+          "pr_auc_trapezoidal": 0.8858824420550653,
+          "mean_actual": 0.3402356301320957,
+          "mean_pred": 0.3615077596341892,
+          "n": 5602
+        }
+      },
+      "4": {
+        "original": {
+          "mean_poisson_deviance": 0.28115376232682576,
+          "mae": 0.2426093057626534,
+          "spearman": 0.7823089853211417,
+          "pr_auc_has_store": 0.932080617701402,
+          "pr_auc_trapezoidal": 0.9320673406500805,
+          "mean_actual": 0.5057732349044104,
+          "mean_pred": 0.48682723090166186,
+          "n": 5283
+        },
+        "no_food": {
+          "mean_poisson_deviance": 0.29595274251547504,
+          "mae": 0.25157189534689767,
+          "spearman": 0.7775043733362459,
+          "pr_auc_has_store": 0.9263409241363045,
+          "pr_auc_trapezoidal": 0.9263124202975949,
+          "mean_actual": 0.5057732349044104,
+          "mean_pred": 0.4820249776028815,
+          "n": 5283
+        }
+      }
+    },
+    "paired_state_bootstrap": {
+      "deviance_change_no_food_minus_original": 0.021040085885066256,
+      "state_cluster_95pct": [
+        0.016077717748225456,
+        0.02566828921596544
+      ],
+      "interpretation": "positive means loss is higher after removal; conditions on fitted OOF predictions"
+    },
+    "stability": {
+      "prediction_pearson": 0.9895181300894963,
+      "prediction_spearman": 0.9554552816305047,
+      "gap_spearman": 0.9210740446662701,
+      "shortlist_overlap": {
+        "20": 18,
+        "50": 38,
+        "100": 78
+      },
+      "mean_absolute_prediction_change": 0.052504604391892064,
+      "original_top20_mean_prediction_change": 0.06045687027363835
+    }
+  },
+  "with_neighbors": {
+    "original": {
+      "mean_poisson_deviance": 0.2714246638171632,
+      "mae": 0.2218932381590415,
+      "spearman": 0.7682805108107347,
+      "pr_auc_has_store": 0.9314737472890299,
+      "pr_auc_trapezoidal": 0.9314694503519514,
+      "mean_actual": 0.45881408648540184,
+      "mean_pred": 0.4573198294826004,
+      "n": 29901
+    },
+    "no_food_original_settings": {
+      "mean_poisson_deviance": 0.2915631838333705,
+      "mae": 0.23190373257065128,
+      "spearman": 0.7624050232236607,
+      "pr_auc_has_store": 0.9240043204376244,
+      "pr_auc_trapezoidal": 0.9239979867551422,
+      "mean_actual": 0.45881408648540184,
+      "mean_pred": 0.4582859012191901,
+      "n": 29901
+    },
+    "no_food_nested_reselected": {
+      "mean_poisson_deviance": 0.2911106325907278,
+      "mae": 0.23162993019763412,
+      "spearman": 0.7626502961530062,
+      "pr_auc_has_store": 0.9243357637423719,
+      "pr_auc_trapezoidal": 0.9243296040816952,
+      "mean_actual": 0.45881408648540184,
+      "mean_pred": 0.45756637442311676,
+      "n": 29901
+    },
+    "by_fold": {
+      "0": {
+        "original": {
+          "mean_poisson_deviance": 0.30313991357410963,
+          "mae": 0.24826081825918708,
+          "spearman": 0.7750469861895337,
+          "pr_auc_has_store": 0.9284251273036169,
+          "pr_auc_trapezoidal": 0.9284001075763022,
+          "mean_actual": 0.4883271897489907,
+          "mean_pred": 0.4979052398640645,
+          "n": 5697
+        },
+        "no_food": {
+          "mean_poisson_deviance": 0.32398557233744507,
+          "mae": 0.2587842240728987,
+          "spearman": 0.7681467106237501,
+          "pr_auc_has_store": 0.9207647748014862,
+          "pr_auc_trapezoidal": 0.9207361917678426,
+          "mean_actual": 0.4883271897489907,
+          "mean_pred": 0.5033813038841849,
+          "n": 5697
+        }
+      },
+      "1": {
+        "original": {
+          "mean_poisson_deviance": 0.3133483723662753,
+          "mae": 0.24847179106091874,
+          "spearman": 0.7746600440222694,
+          "pr_auc_has_store": 0.9192453288990793,
+          "pr_auc_trapezoidal": 0.9192231412644793,
+          "mean_actual": 0.4962335216572505,
+          "mean_pred": 0.5036291442516788,
+          "n": 7434
+        },
+        "no_food": {
+          "mean_poisson_deviance": 0.3310679481853861,
+          "mae": 0.2566998621896687,
+          "spearman": 0.7696382819721906,
+          "pr_auc_has_store": 0.9131618312713945,
+          "pr_auc_trapezoidal": 0.9131306473156029,
+          "mean_actual": 0.4962335216572505,
+          "mean_pred": 0.497811429064229,
+          "n": 7434
+        }
+      },
+      "2": {
+        "original": {
+          "mean_poisson_deviance": 0.21129400535233303,
+          "mae": 0.18835908470048343,
+          "spearman": 0.7827400689854461,
+          "pr_auc_has_store": 0.9564918372461431,
+          "pr_auc_trapezoidal": 0.9564712869954853,
+          "mean_actual": 0.453695836873407,
+          "mean_pred": 0.4399897953740977,
+          "n": 5885
+        },
+        "no_food": {
+          "mean_poisson_deviance": 0.23975888216038363,
+          "mae": 0.2000525264905052,
+          "spearman": 0.7759033299043953,
+          "pr_auc_has_store": 0.9471636924137408,
+          "pr_auc_trapezoidal": 0.947139326493256,
+          "mean_actual": 0.453695836873407,
+          "mean_pred": 0.43961285522797106,
+          "n": 5885
+        }
+      },
+      "3": {
+        "original": {
+          "mean_poisson_deviance": 0.24524124112056817,
+          "mae": 0.18185683809320247,
+          "spearman": 0.7096099476427901,
+          "pr_auc_has_store": 0.9118995444213135,
+          "pr_auc_trapezoidal": 0.9118611793150225,
+          "mean_actual": 0.3402356301320957,
+          "mean_pred": 0.35001521674520186,
+          "n": 5602
+        },
+        "no_food": {
+          "mean_poisson_deviance": 0.26241603224392507,
+          "mae": 0.1918915950714926,
+          "spearman": 0.7042530274353678,
+          "pr_auc_has_store": 0.9047834409697172,
+          "pr_auc_trapezoidal": 0.904742320595268,
+          "mean_actual": 0.3402356301320957,
+          "mean_pred": 0.35732860969776176,
+          "n": 5602
+        }
+      },
+      "4": {
+        "original": {
+          "mean_poisson_deviance": 0.272977916096631,
+          "mae": 0.2358685060313412,
+          "spearman": 0.7909409696062052,
+          "pr_auc_has_store": 0.941141110577808,
+          "pr_auc_trapezoidal": 0.9411464642995632,
+          "mean_actual": 0.5057732349044104,
+          "mean_pred": 0.4814782929213502,
+          "n": 5283
+        },
+        "no_food": {
+          "mean_poisson_deviance": 0.28706387630786295,
+          "mae": 0.24438391232084636,
+          "spearman": 0.7832776609179741,
+          "pr_auc_has_store": 0.9365625703519338,
+          "pr_auc_trapezoidal": 0.9365399933473678,
+          "mean_actual": 0.5057732349044104,
+          "mean_pred": 0.4778198344104611,
+          "n": 5283
+        }
+      }
+    },
+    "paired_state_bootstrap": {
+      "deviance_change_no_food_minus_original": 0.019685968773564547,
+      "state_cluster_95pct": [
+        0.014997922248205217,
+        0.0242257259150415
+      ],
+      "interpretation": "positive means loss is higher after removal; conditions on fitted OOF predictions"
+    },
+    "stability": {
+      "prediction_pearson": 0.9892466966005842,
+      "prediction_spearman": 0.9582704935116662,
+      "gap_spearman": 0.9181404272638662,
+      "shortlist_overlap": {
+        "20": 13,
+        "50": 39,
+        "100": 73
+      },
+      "mean_absolute_prediction_change": 0.05298059631625823,
+      "original_top20_mean_prediction_change": 0.04450136034934045
+    }
+  }
+}

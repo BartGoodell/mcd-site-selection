@@ -1,0 +1,11 @@
+# Claude's pipeline and models (versions used for the published results)
+numpy==2.3.2
+pandas==2.3.1
+scipy==1.16.1
+scikit-learn==1.7.1
+statsmodels==0.15.0
+geopandas==1.2.1
+pyogrio==0.13.0
+matplotlib==3.10.5
+requests==2.32.4
+# ChatGPT's code has its own list: chatgpt/requirements.txt (adds lightgbm)

@@ -1,0 +1,30 @@
+{
+  "full": {
+    "mean_poisson_deviance": 0.2812,
+    "mae": 0.2254,
+    "spearman": 0.7634,
+    "pr_auc_has_store": 0.9219
+  },
+  "no_food": {
+    "mean_poisson_deviance": 0.3029,
+    "mae": 0.2365,
+    "spearman": 0.7567,
+    "pr_auc_has_store": 0.9131,
+    "gap_spearman_vs_full": 0.926,
+    "top20_overlap_with_full": 12,
+    "top50_overlap_with_full": 32,
+    "top100_overlap_with_full": 74,
+    "mean_gap_change_zero_store_zctas": 0.0093
+  },
+  "no_mcd_staff": {
+    "mean_poisson_deviance": 0.3057,
+    "mae": 0.2375,
+    "spearman": 0.7559,
+    "pr_auc_has_store": 0.9127,
+    "gap_spearman_vs_full": 0.9021,
+    "top20_overlap_with_full": 11,
+    "top50_overlap_with_full": 34,
+    "top100_overlap_with_full": 73,
+    "mean_gap_change_zero_store_zctas": 0.0101
+  }
+}

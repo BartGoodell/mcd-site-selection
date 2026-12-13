@@ -1,0 +1,9 @@
+packages/
+.venv/
+__pycache__/
+plot-cache/
+*.pyc
+*.zip
+*.log
+.DS_Store
+Thumbs.db

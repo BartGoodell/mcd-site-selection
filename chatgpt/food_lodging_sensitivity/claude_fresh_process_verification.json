@@ -1,0 +1,22 @@
+{
+  "without_neighbors": {
+    "status": "PASS",
+    "rows": 29901,
+    "scores": {
+      "mean_poisson_deviance": 0.28121524018861505,
+      "mae": 0.2253503408493288,
+      "spearman": 0.7634448346105145,
+      "pr_auc_has_store": 0.9218512643219418
+    }
+  },
+  "with_neighbors": {
+    "status": "PASS",
+    "rows": 29901,
+    "scores": {
+      "mean_poisson_deviance": 0.27001875439544976,
+      "mae": 0.21903568060761835,
+      "spearman": 0.7685188359399977,
+      "pr_auc_has_store": 0.9316556311435632
+    }
+  }
+}

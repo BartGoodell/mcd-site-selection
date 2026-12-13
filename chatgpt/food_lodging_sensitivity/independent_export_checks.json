@@ -1,0 +1,22 @@
+{
+  "oof_no_food_without_neighbors.csv": {
+    "status": "PASS",
+    "n": 29901,
+    "recomputed_deviance": 0.30192816872572664
+  },
+  "oof_no_food_original_settings_without_neighbors.csv": {
+    "status": "PASS",
+    "n": 29901,
+    "recomputed_deviance": 0.3021337370186578
+  },
+  "oof_no_food_with_neighbors.csv": {
+    "status": "PASS",
+    "n": 29901,
+    "recomputed_deviance": 0.2911106325907356
+  },
+  "oof_no_food_original_settings_with_neighbors.csv": {
+    "status": "PASS",
+    "n": 29901,
+    "recomputed_deviance": 0.2915631838333681
+  }
+}

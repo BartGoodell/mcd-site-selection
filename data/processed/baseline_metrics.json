@@ -1,0 +1,55 @@
+{
+  "population_only_poisson": {
+    "mean_poisson_deviance": 0.4309,
+    "mae": 0.3141,
+    "spearman": 0.7179,
+    "pr_auc_has_store": 0.856,
+    "share_with_store": 0.3168
+  },
+  "flat_rate_per_resident": {
+    "mean_poisson_deviance": 0.4308,
+    "mae": 0.315,
+    "spearman": 0.7179,
+    "pr_auc_has_store": 0.8562,
+    "share_with_store": 0.3168
+  },
+  "by_fold": {
+    "0": {
+      "mean_poisson_deviance": 0.4709,
+      "mae": 0.3461,
+      "spearman": 0.7203,
+      "pr_auc_has_store": 0.8569,
+      "share_with_store": 0.3377
+    },
+    "1": {
+      "mean_poisson_deviance": 0.4929,
+      "mae": 0.3537,
+      "spearman": 0.7094,
+      "pr_auc_has_store": 0.8361,
+      "share_with_store": 0.3497
+    },
+    "2": {
+      "mean_poisson_deviance": 0.3847,
+      "mae": 0.2884,
+      "spearman": 0.736,
+      "pr_auc_has_store": 0.8944,
+      "share_with_store": 0.3028
+    },
+    "3": {
+      "mean_poisson_deviance": 0.3747,
+      "mae": 0.2562,
+      "spearman": 0.6658,
+      "pr_auc_has_store": 0.8218,
+      "share_with_store": 0.2463
+    },
+    "4": {
+      "mean_poisson_deviance": 0.4118,
+      "mae": 0.3141,
+      "spearman": 0.7467,
+      "pr_auc_has_store": 0.8862,
+      "share_with_store": 0.3381
+    }
+  },
+  "log_pop_coef": 1.044,
+  "pearson_dispersion": 0.53
+}

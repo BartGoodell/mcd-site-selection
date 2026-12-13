@@ -1,0 +1,13 @@
+# Large Census downloads: see README "Reproduce"
+data/raw/census/
+# Python
+__pycache__/
+*.pyc
+.venv/
+chatgpt/packages/
+chatgpt/plot-cache/
+# OS and archives
+*.zip
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,542 @@
+[
+  {
+    "variant": "without_neighbors",
+    "fold": 0,
+    "selected_no_food": {
+      "kind": "gbm",
+      "leaves": 15,
+      "trees": 350
+    },
+    "original_config": {
+      "kind": "gbm",
+      "leaves": 31,
+      "trees": 300
+    },
+    "candidate_scores": [
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.01
+        },
+        "inner_deviance": 0.32946829101717434
+      },
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.1
+        },
+        "inner_deviance": 0.35117888810705344
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 7,
+          "trees": 400
+        },
+        "inner_deviance": 0.297121700126625
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 15,
+          "trees": 350
+        },
+        "inner_deviance": 0.29493900675332435
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 31,
+          "trees": 300
+        },
+        "inner_deviance": 0.29512584096275213
+      }
+    ]
+  },
+  {
+    "variant": "without_neighbors",
+    "fold": 1,
+    "selected_no_food": {
+      "kind": "gbm",
+      "leaves": 15,
+      "trees": 350
+    },
+    "original_config": {
+      "kind": "gbm",
+      "leaves": 15,
+      "trees": 350
+    },
+    "candidate_scores": [
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.01
+        },
+        "inner_deviance": 0.3212851341514767
+      },
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.1
+        },
+        "inner_deviance": 0.34360437182905035
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 7,
+          "trees": 400
+        },
+        "inner_deviance": 0.29198911144466505
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 15,
+          "trees": 350
+        },
+        "inner_deviance": 0.29006847487493054
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 31,
+          "trees": 300
+        },
+        "inner_deviance": 0.29136907131985446
+      }
+    ]
+  },
+  {
+    "variant": "without_neighbors",
+    "fold": 2,
+    "selected_no_food": {
+      "kind": "gbm",
+      "leaves": 15,
+      "trees": 350
+    },
+    "original_config": {
+      "kind": "gbm",
+      "leaves": 31,
+      "trees": 300
+    },
+    "candidate_scores": [
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.01
+        },
+        "inner_deviance": 0.34848790185874184
+      },
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.1
+        },
+        "inner_deviance": 0.36948533547577345
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 7,
+          "trees": 400
+        },
+        "inner_deviance": 0.318157616167723
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 15,
+          "trees": 350
+        },
+        "inner_deviance": 0.31559965851941224
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 31,
+          "trees": 300
+        },
+        "inner_deviance": 0.31641093390915326
+      }
+    ]
+  },
+  {
+    "variant": "without_neighbors",
+    "fold": 3,
+    "selected_no_food": {
+      "kind": "gbm",
+      "leaves": 15,
+      "trees": 350
+    },
+    "original_config": {
+      "kind": "gbm",
+      "leaves": 15,
+      "trees": 350
+    },
+    "candidate_scores": [
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.01
+        },
+        "inner_deviance": 0.34446477468361586
+      },
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.1
+        },
+        "inner_deviance": 0.36425453470425523
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 7,
+          "trees": 400
+        },
+        "inner_deviance": 0.3107914779283145
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 15,
+          "trees": 350
+        },
+        "inner_deviance": 0.3092648601388087
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 31,
+          "trees": 300
+        },
+        "inner_deviance": 0.3094931852789053
+      }
+    ]
+  },
+  {
+    "variant": "without_neighbors",
+    "fold": 4,
+    "selected_no_food": {
+      "kind": "gbm",
+      "leaves": 15,
+      "trees": 350
+    },
+    "original_config": {
+      "kind": "gbm",
+      "leaves": 15,
+      "trees": 350
+    },
+    "candidate_scores": [
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.01
+        },
+        "inner_deviance": 0.3352541270465338
+      },
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.1
+        },
+        "inner_deviance": 0.3567113732927228
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 7,
+          "trees": 400
+        },
+        "inner_deviance": 0.30739648711200035
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 15,
+          "trees": 350
+        },
+        "inner_deviance": 0.30612906743886886
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 31,
+          "trees": 300
+        },
+        "inner_deviance": 0.30650588167435594
+      }
+    ]
+  },
+  {
+    "variant": "with_neighbors",
+    "fold": 0,
+    "selected_no_food": {
+      "kind": "gbm",
+      "leaves": 31,
+      "trees": 300
+    },
+    "original_config": {
+      "kind": "gbm",
+      "leaves": 31,
+      "trees": 300
+    },
+    "candidate_scores": [
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.01
+        },
+        "inner_deviance": 0.32225780464055115
+      },
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.1
+        },
+        "inner_deviance": 0.34396980357549706
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 7,
+          "trees": 400
+        },
+        "inner_deviance": 0.29051551098333295
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 15,
+          "trees": 350
+        },
+        "inner_deviance": 0.28703838039368035
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 31,
+          "trees": 300
+        },
+        "inner_deviance": 0.28583206093764896
+      }
+    ]
+  },
+  {
+    "variant": "with_neighbors",
+    "fold": 1,
+    "selected_no_food": {
+      "kind": "gbm",
+      "leaves": 31,
+      "trees": 300
+    },
+    "original_config": {
+      "kind": "gbm",
+      "leaves": 15,
+      "trees": 350
+    },
+    "candidate_scores": [
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.01
+        },
+        "inner_deviance": 0.31575651042040737
+      },
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.1
+        },
+        "inner_deviance": 0.3380053164386301
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 7,
+          "trees": 400
+        },
+        "inner_deviance": 0.2843723109583251
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 15,
+          "trees": 350
+        },
+        "inner_deviance": 0.280887515611468
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 31,
+          "trees": 300
+        },
+        "inner_deviance": 0.28032503307906315
+      }
+    ]
+  },
+  {
+    "variant": "with_neighbors",
+    "fold": 2,
+    "selected_no_food": {
+      "kind": "gbm",
+      "leaves": 31,
+      "trees": 300
+    },
+    "original_config": {
+      "kind": "gbm",
+      "leaves": 31,
+      "trees": 300
+    },
+    "candidate_scores": [
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.01
+        },
+        "inner_deviance": 0.341426104039433
+      },
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.1
+        },
+        "inner_deviance": 0.36284443920428316
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 7,
+          "trees": 400
+        },
+        "inner_deviance": 0.3108990296178256
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 15,
+          "trees": 350
+        },
+        "inner_deviance": 0.3068584058162146
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 31,
+          "trees": 300
+        },
+        "inner_deviance": 0.30617266848714025
+      }
+    ]
+  },
+  {
+    "variant": "with_neighbors",
+    "fold": 3,
+    "selected_no_food": {
+      "kind": "gbm",
+      "leaves": 31,
+      "trees": 300
+    },
+    "original_config": {
+      "kind": "gbm",
+      "leaves": 31,
+      "trees": 300
+    },
+    "candidate_scores": [
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.01
+        },
+        "inner_deviance": 0.33770812344997847
+      },
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.1
+        },
+        "inner_deviance": 0.3577343686880965
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 7,
+          "trees": 400
+        },
+        "inner_deviance": 0.3045061436928274
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 15,
+          "trees": 350
+        },
+        "inner_deviance": 0.3004940092218686
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 31,
+          "trees": 300
+        },
+        "inner_deviance": 0.2990779918279041
+      }
+    ]
+  },
+  {
+    "variant": "with_neighbors",
+    "fold": 4,
+    "selected_no_food": {
+      "kind": "gbm",
+      "leaves": 31,
+      "trees": 300
+    },
+    "original_config": {
+      "kind": "gbm",
+      "leaves": 31,
+      "trees": 300
+    },
+    "candidate_scores": [
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.01
+        },
+        "inner_deviance": 0.3294346353148473
+      },
+      {
+        "config": {
+          "kind": "glm",
+          "alpha": 0.1
+        },
+        "inner_deviance": 0.3503021227479275
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 7,
+          "trees": 400
+        },
+        "inner_deviance": 0.2995044838158347
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 15,
+          "trees": 350
+        },
+        "inner_deviance": 0.2960293481898593
+      },
+      {
+        "config": {
+          "kind": "gbm",
+          "leaves": 31,
+          "trees": 300
+        },
+        "inner_deviance": 0.2947644995162028
+      }
+    ]
+  }
+]

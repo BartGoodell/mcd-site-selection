@@ -1,0 +1,1567 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Food/lodging employment sensitivity</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:1400px;margin:36px auto;padding:0 24px;color:#172c3c}table{display:block;overflow-x:auto;border-collapse:collapse;font-size:13px;white-space:nowrap}th,td{padding:7px 10px;border-bottom:1px solid #dae2e8;text-align:right}th{background:#edf2f6}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f5f7;padding:16px}h2{margin-top:36px}</style><h1>Food/lodging employment sensitivity</h1><p>29,901 eligible ZCTAs; original frozen state folds; removal of one employment feature; unchanged candidate grid.</p><h2>Scores</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>variant</th>
+      <th>run</th>
+      <th>mean_poisson_deviance</th>
+      <th>mae</th>
+      <th>spearman</th>
+      <th>pr_auc_has_store</th>
+      <th>pr_auc_trapezoidal</th>
+      <th>mean_actual</th>
+      <th>mean_pred</th>
+      <th>n</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>without_neighbors</td>
+      <td>original</td>
+      <td>0.2809</td>
+      <td>0.2274</td>
+      <td>0.7636</td>
+      <td>0.9220</td>
+      <td>0.9220</td>
+      <td>0.4588</td>
+      <td>0.4582</td>
+      <td>29901</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>no_food_original_settings</td>
+      <td>0.3021</td>
+      <td>0.2382</td>
+      <td>0.7570</td>
+      <td>0.9129</td>
+      <td>0.9129</td>
+      <td>0.4588</td>
+      <td>0.4585</td>
+      <td>29901</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>no_food_nested_reselected</td>
+      <td>0.3019</td>
+      <td>0.2385</td>
+      <td>0.7570</td>
+      <td>0.9131</td>
+      <td>0.9130</td>
+      <td>0.4588</td>
+      <td>0.4583</td>
+      <td>29901</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>original</td>
+      <td>0.2714</td>
+      <td>0.2219</td>
+      <td>0.7683</td>
+      <td>0.9315</td>
+      <td>0.9315</td>
+      <td>0.4588</td>
+      <td>0.4573</td>
+      <td>29901</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>no_food_original_settings</td>
+      <td>0.2916</td>
+      <td>0.2319</td>
+      <td>0.7624</td>
+      <td>0.9240</td>
+      <td>0.9240</td>
+      <td>0.4588</td>
+      <td>0.4583</td>
+      <td>29901</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>no_food_nested_reselected</td>
+      <td>0.2911</td>
+      <td>0.2316</td>
+      <td>0.7627</td>
+      <td>0.9243</td>
+      <td>0.9243</td>
+      <td>0.4588</td>
+      <td>0.4576</td>
+      <td>29901</td>
+    </tr>
+  </tbody>
+</table><h2>without neighbors</h2><pre>{
+  &quot;stability&quot;: {
+    &quot;prediction_pearson&quot;: 0.9895181300894963,
+    &quot;prediction_spearman&quot;: 0.9554552816305047,
+    &quot;gap_spearman&quot;: 0.9210740446662701,
+    &quot;shortlist_overlap&quot;: {
+      &quot;20&quot;: 18,
+      &quot;50&quot;: 38,
+      &quot;100&quot;: 78
+    },
+    &quot;mean_absolute_prediction_change&quot;: 0.052504604391892064,
+    &quot;original_top20_mean_prediction_change&quot;: 0.06045687027363835
+  },
+  &quot;paired_state_bootstrap&quot;: {
+    &quot;deviance_change_no_food_minus_original&quot;: 0.021040085885066256,
+    &quot;state_cluster_95pct&quot;: [
+      0.016077717748225456,
+      0.02566828921596544
+    ],
+    &quot;interpretation&quot;: &quot;positive means loss is higher after removal; conditions on fitted OOF predictions&quot;
+  }
+}</pre><h3>New top 20</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>zcta</th>
+      <th>state</th>
+      <th>pop</th>
+      <th>actual</th>
+      <th>original_pred</th>
+      <th>no_food_pred</th>
+      <th>original_gap</th>
+      <th>no_food_gap</th>
+      <th>original_gap_rank</th>
+      <th>no_food_gap_rank</th>
+      <th>flags</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>08701</td>
+      <td>NJ</td>
+      <td>139149</td>
+      <td>0</td>
+      <td>2.7687</td>
+      <td>3.6052</td>
+      <td>2.7687</td>
+      <td>3.6052</td>
+      <td>3</td>
+      <td>1</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85008</td>
+      <td>AZ</td>
+      <td>59716</td>
+      <td>0</td>
+      <td>2.8357</td>
+      <td>2.8918</td>
+      <td>2.8357</td>
+      <td>2.8918</td>
+      <td>2</td>
+      <td>2</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>85204</td>
+      <td>AZ</td>
+      <td>65155</td>
+      <td>0</td>
+      <td>2.9645</td>
+      <td>2.8733</td>
+      <td>2.9645</td>
+      <td>2.8733</td>
+      <td>1</td>
+      <td>3</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>92407</td>
+      <td>CA</td>
+      <td>71711</td>
+      <td>0</td>
+      <td>2.2631</td>
+      <td>2.8033</td>
+      <td>2.2631</td>
+      <td>2.8033</td>
+      <td>9</td>
+      <td>4</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>11746</td>
+      <td>NY</td>
+      <td>65747</td>
+      <td>0</td>
+      <td>2.6563</td>
+      <td>2.5924</td>
+      <td>2.6563</td>
+      <td>2.5924</td>
+      <td>4</td>
+      <td>5</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85705</td>
+      <td>AZ</td>
+      <td>54700</td>
+      <td>1</td>
+      <td>3.3047</td>
+      <td>3.5019</td>
+      <td>2.3047</td>
+      <td>2.5019</td>
+      <td>8</td>
+      <td>6</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>32825</td>
+      <td>FL</td>
+      <td>63698</td>
+      <td>0</td>
+      <td>1.9456</td>
+      <td>2.3822</td>
+      <td>1.9456</td>
+      <td>2.3822</td>
+      <td>19</td>
+      <td>7</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>95407</td>
+      <td>CA</td>
+      <td>42036</td>
+      <td>0</td>
+      <td>1.9438</td>
+      <td>2.3637</td>
+      <td>1.9438</td>
+      <td>2.3637</td>
+      <td>20</td>
+      <td>8</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>30060</td>
+      <td>GA</td>
+      <td>38499</td>
+      <td>0</td>
+      <td>2.2268</td>
+      <td>2.2393</td>
+      <td>2.2268</td>
+      <td>2.2393</td>
+      <td>10</td>
+      <td>9</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>21703</td>
+      <td>MD</td>
+      <td>41960</td>
+      <td>0</td>
+      <td>2.4009</td>
+      <td>2.2265</td>
+      <td>2.4009</td>
+      <td>2.2265</td>
+      <td>5</td>
+      <td>10</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>07032</td>
+      <td>NJ</td>
+      <td>40614</td>
+      <td>0</td>
+      <td>1.9055</td>
+      <td>2.2048</td>
+      <td>1.9055</td>
+      <td>2.2048</td>
+      <td>27</td>
+      <td>11</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>59718</td>
+      <td>MT</td>
+      <td>44585</td>
+      <td>0</td>
+      <td>2.0577</td>
+      <td>2.2043</td>
+      <td>2.0577</td>
+      <td>2.2043</td>
+      <td>16</td>
+      <td>12</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>77074</td>
+      <td>TX</td>
+      <td>38660</td>
+      <td>0</td>
+      <td>2.3131</td>
+      <td>2.2007</td>
+      <td>2.3131</td>
+      <td>2.2007</td>
+      <td>7</td>
+      <td>13</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>33311</td>
+      <td>FL</td>
+      <td>74898</td>
+      <td>1</td>
+      <td>2.4439</td>
+      <td>3.1233</td>
+      <td>1.4439</td>
+      <td>2.1233</td>
+      <td>143</td>
+      <td>14</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>11219</td>
+      <td>NY</td>
+      <td>94196</td>
+      <td>0</td>
+      <td>2.2208</td>
+      <td>2.0810</td>
+      <td>2.2208</td>
+      <td>2.0810</td>
+      <td>11</td>
+      <td>15</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85365</td>
+      <td>AZ</td>
+      <td>54775</td>
+      <td>1</td>
+      <td>3.0784</td>
+      <td>3.0704</td>
+      <td>2.0784</td>
+      <td>2.0704</td>
+      <td>13</td>
+      <td>16</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>95112</td>
+      <td>CA</td>
+      <td>57373</td>
+      <td>0</td>
+      <td>2.0692</td>
+      <td>2.0596</td>
+      <td>2.0692</td>
+      <td>2.0596</td>
+      <td>15</td>
+      <td>17</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>89074</td>
+      <td>NV</td>
+      <td>52388</td>
+      <td>0</td>
+      <td>1.9888</td>
+      <td>2.0408</td>
+      <td>1.9888</td>
+      <td>2.0408</td>
+      <td>17</td>
+      <td>18</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>92683</td>
+      <td>CA</td>
+      <td>89833</td>
+      <td>1</td>
+      <td>3.3235</td>
+      <td>3.0387</td>
+      <td>2.3235</td>
+      <td>2.0387</td>
+      <td>6</td>
+      <td>19</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>06810</td>
+      <td>CT</td>
+      <td>55833</td>
+      <td>1</td>
+      <td>3.1003</td>
+      <td>3.0274</td>
+      <td>2.1003</td>
+      <td>2.0274</td>
+      <td>12</td>
+      <td>20</td>
+      <td>none</td>
+    </tr>
+  </tbody>
+</table><h3>Original top 20 followed through removal</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>zcta</th>
+      <th>state</th>
+      <th>pop</th>
+      <th>actual</th>
+      <th>original_pred</th>
+      <th>no_food_pred</th>
+      <th>original_gap</th>
+      <th>no_food_gap</th>
+      <th>original_gap_rank</th>
+      <th>no_food_gap_rank</th>
+      <th>flags</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>85204</td>
+      <td>AZ</td>
+      <td>65155</td>
+      <td>0</td>
+      <td>2.9645</td>
+      <td>2.8733</td>
+      <td>2.9645</td>
+      <td>2.8733</td>
+      <td>1</td>
+      <td>3</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85008</td>
+      <td>AZ</td>
+      <td>59716</td>
+      <td>0</td>
+      <td>2.8357</td>
+      <td>2.8918</td>
+      <td>2.8357</td>
+      <td>2.8918</td>
+      <td>2</td>
+      <td>2</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>08701</td>
+      <td>NJ</td>
+      <td>139149</td>
+      <td>0</td>
+      <td>2.7687</td>
+      <td>3.6052</td>
+      <td>2.7687</td>
+      <td>3.6052</td>
+      <td>3</td>
+      <td>1</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>11746</td>
+      <td>NY</td>
+      <td>65747</td>
+      <td>0</td>
+      <td>2.6563</td>
+      <td>2.5924</td>
+      <td>2.6563</td>
+      <td>2.5924</td>
+      <td>4</td>
+      <td>5</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>21703</td>
+      <td>MD</td>
+      <td>41960</td>
+      <td>0</td>
+      <td>2.4009</td>
+      <td>2.2265</td>
+      <td>2.4009</td>
+      <td>2.2265</td>
+      <td>5</td>
+      <td>10</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>92683</td>
+      <td>CA</td>
+      <td>89833</td>
+      <td>1</td>
+      <td>3.3235</td>
+      <td>3.0387</td>
+      <td>2.3235</td>
+      <td>2.0387</td>
+      <td>6</td>
+      <td>19</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>77074</td>
+      <td>TX</td>
+      <td>38660</td>
+      <td>0</td>
+      <td>2.3131</td>
+      <td>2.2007</td>
+      <td>2.3131</td>
+      <td>2.2007</td>
+      <td>7</td>
+      <td>13</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85705</td>
+      <td>AZ</td>
+      <td>54700</td>
+      <td>1</td>
+      <td>3.3047</td>
+      <td>3.5019</td>
+      <td>2.3047</td>
+      <td>2.5019</td>
+      <td>8</td>
+      <td>6</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>92407</td>
+      <td>CA</td>
+      <td>71711</td>
+      <td>0</td>
+      <td>2.2631</td>
+      <td>2.8033</td>
+      <td>2.2631</td>
+      <td>2.8033</td>
+      <td>9</td>
+      <td>4</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>30060</td>
+      <td>GA</td>
+      <td>38499</td>
+      <td>0</td>
+      <td>2.2268</td>
+      <td>2.2393</td>
+      <td>2.2268</td>
+      <td>2.2393</td>
+      <td>10</td>
+      <td>9</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>11219</td>
+      <td>NY</td>
+      <td>94196</td>
+      <td>0</td>
+      <td>2.2208</td>
+      <td>2.0810</td>
+      <td>2.2208</td>
+      <td>2.0810</td>
+      <td>11</td>
+      <td>15</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>06810</td>
+      <td>CT</td>
+      <td>55833</td>
+      <td>1</td>
+      <td>3.1003</td>
+      <td>3.0274</td>
+      <td>2.1003</td>
+      <td>2.0274</td>
+      <td>12</td>
+      <td>20</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85365</td>
+      <td>AZ</td>
+      <td>54775</td>
+      <td>1</td>
+      <td>3.0784</td>
+      <td>3.0704</td>
+      <td>2.0784</td>
+      <td>2.0704</td>
+      <td>13</td>
+      <td>16</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>88011</td>
+      <td>NM</td>
+      <td>33064</td>
+      <td>0</td>
+      <td>2.0762</td>
+      <td>1.9904</td>
+      <td>2.0762</td>
+      <td>1.9904</td>
+      <td>14</td>
+      <td>21</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>95112</td>
+      <td>CA</td>
+      <td>57373</td>
+      <td>0</td>
+      <td>2.0692</td>
+      <td>2.0596</td>
+      <td>2.0692</td>
+      <td>2.0596</td>
+      <td>15</td>
+      <td>17</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>59718</td>
+      <td>MT</td>
+      <td>44585</td>
+      <td>0</td>
+      <td>2.0577</td>
+      <td>2.2043</td>
+      <td>2.0577</td>
+      <td>2.2043</td>
+      <td>16</td>
+      <td>12</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>89074</td>
+      <td>NV</td>
+      <td>52388</td>
+      <td>0</td>
+      <td>1.9888</td>
+      <td>2.0408</td>
+      <td>1.9888</td>
+      <td>2.0408</td>
+      <td>17</td>
+      <td>18</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>37042</td>
+      <td>TN</td>
+      <td>87652</td>
+      <td>1</td>
+      <td>2.9697</td>
+      <td>2.5239</td>
+      <td>1.9697</td>
+      <td>1.5239</td>
+      <td>18</td>
+      <td>101</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>32825</td>
+      <td>FL</td>
+      <td>63698</td>
+      <td>0</td>
+      <td>1.9456</td>
+      <td>2.3822</td>
+      <td>1.9456</td>
+      <td>2.3822</td>
+      <td>19</td>
+      <td>7</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>95407</td>
+      <td>CA</td>
+      <td>42036</td>
+      <td>0</td>
+      <td>1.9438</td>
+      <td>2.3637</td>
+      <td>1.9438</td>
+      <td>2.3637</td>
+      <td>20</td>
+      <td>8</td>
+      <td>none</td>
+    </tr>
+  </tbody>
+</table><h3>Largest remaining predictors by held-out permutation loss</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>variant</th>
+      <th>feature</th>
+      <th>deviance_increase</th>
+      <th>positive_folds</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>without_neighbors</td>
+      <td>jobs_retail</td>
+      <td>0.9655</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>jobs_total</td>
+      <td>0.1526</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>pop</td>
+      <td>0.0548</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>households</td>
+      <td>0.0335</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>jobs_health</td>
+      <td>0.0213</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>sh_bachelors_plus</td>
+      <td>0.0048</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>land_sqmi</td>
+      <td>0.0045</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>sh_commute_car</td>
+      <td>0.0036</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>median_hh_income_moe</td>
+      <td>0.0032</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>interstate_miles</td>
+      <td>0.0030</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>primary_road_miles</td>
+      <td>0.0015</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>without_neighbors</td>
+      <td>density</td>
+      <td>0.0014</td>
+      <td>4.0000</td>
+    </tr>
+  </tbody>
+</table><h2>with neighbors</h2><pre>{
+  &quot;stability&quot;: {
+    &quot;prediction_pearson&quot;: 0.9892466966005842,
+    &quot;prediction_spearman&quot;: 0.9582704935116662,
+    &quot;gap_spearman&quot;: 0.9181404272638662,
+    &quot;shortlist_overlap&quot;: {
+      &quot;20&quot;: 13,
+      &quot;50&quot;: 39,
+      &quot;100&quot;: 73
+    },
+    &quot;mean_absolute_prediction_change&quot;: 0.05298059631625823,
+    &quot;original_top20_mean_prediction_change&quot;: 0.04450136034934045
+  },
+  &quot;paired_state_bootstrap&quot;: {
+    &quot;deviance_change_no_food_minus_original&quot;: 0.019685968773564547,
+    &quot;state_cluster_95pct&quot;: [
+      0.014997922248205217,
+      0.0242257259150415
+    ],
+    &quot;interpretation&quot;: &quot;positive means loss is higher after removal; conditions on fitted OOF predictions&quot;
+  }
+}</pre><h3>New top 20</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>zcta</th>
+      <th>state</th>
+      <th>pop</th>
+      <th>actual</th>
+      <th>original_pred</th>
+      <th>no_food_pred</th>
+      <th>original_gap</th>
+      <th>no_food_gap</th>
+      <th>original_gap_rank</th>
+      <th>no_food_gap_rank</th>
+      <th>flags</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>08701</td>
+      <td>NJ</td>
+      <td>139149</td>
+      <td>0</td>
+      <td>2.5732</td>
+      <td>3.0899</td>
+      <td>2.5732</td>
+      <td>3.0899</td>
+      <td>3</td>
+      <td>1</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85008</td>
+      <td>AZ</td>
+      <td>59716</td>
+      <td>0</td>
+      <td>2.7015</td>
+      <td>2.8303</td>
+      <td>2.7015</td>
+      <td>2.8303</td>
+      <td>2</td>
+      <td>2</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>85204</td>
+      <td>AZ</td>
+      <td>65155</td>
+      <td>0</td>
+      <td>2.8051</td>
+      <td>2.7199</td>
+      <td>2.8051</td>
+      <td>2.7199</td>
+      <td>1</td>
+      <td>3</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>92407</td>
+      <td>CA</td>
+      <td>71711</td>
+      <td>0</td>
+      <td>2.2613</td>
+      <td>2.7191</td>
+      <td>2.2613</td>
+      <td>2.7191</td>
+      <td>5</td>
+      <td>4</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>95407</td>
+      <td>CA</td>
+      <td>42036</td>
+      <td>0</td>
+      <td>2.0209</td>
+      <td>2.5010</td>
+      <td>2.0209</td>
+      <td>2.5010</td>
+      <td>9</td>
+      <td>5</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>11219</td>
+      <td>NY</td>
+      <td>94196</td>
+      <td>0</td>
+      <td>2.4859</td>
+      <td>2.4763</td>
+      <td>2.4859</td>
+      <td>2.4763</td>
+      <td>4</td>
+      <td>6</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>11746</td>
+      <td>NY</td>
+      <td>65747</td>
+      <td>0</td>
+      <td>2.1461</td>
+      <td>2.3726</td>
+      <td>2.1461</td>
+      <td>2.3726</td>
+      <td>8</td>
+      <td>7</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>30060</td>
+      <td>GA</td>
+      <td>38499</td>
+      <td>0</td>
+      <td>2.1661</td>
+      <td>2.2364</td>
+      <td>2.1661</td>
+      <td>2.2364</td>
+      <td>7</td>
+      <td>8</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>92570</td>
+      <td>CA</td>
+      <td>58082</td>
+      <td>0</td>
+      <td>1.8058</td>
+      <td>2.1367</td>
+      <td>1.8058</td>
+      <td>2.1367</td>
+      <td>26</td>
+      <td>9</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>28677</td>
+      <td>NC</td>
+      <td>38819</td>
+      <td>0</td>
+      <td>1.7954</td>
+      <td>2.1322</td>
+      <td>1.7954</td>
+      <td>2.1322</td>
+      <td>27</td>
+      <td>10</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85365</td>
+      <td>AZ</td>
+      <td>54775</td>
+      <td>1</td>
+      <td>2.9796</td>
+      <td>3.1217</td>
+      <td>1.9796</td>
+      <td>2.1217</td>
+      <td>11</td>
+      <td>11</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>85705</td>
+      <td>AZ</td>
+      <td>54700</td>
+      <td>1</td>
+      <td>2.9320</td>
+      <td>3.1037</td>
+      <td>1.9320</td>
+      <td>2.1037</td>
+      <td>14</td>
+      <td>12</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85029</td>
+      <td>AZ</td>
+      <td>49683</td>
+      <td>0</td>
+      <td>1.9789</td>
+      <td>2.0069</td>
+      <td>1.9789</td>
+      <td>2.0069</td>
+      <td>12</td>
+      <td>13</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>77074</td>
+      <td>TX</td>
+      <td>38660</td>
+      <td>0</td>
+      <td>2.1711</td>
+      <td>2.0032</td>
+      <td>2.1711</td>
+      <td>2.0032</td>
+      <td>6</td>
+      <td>14</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>32825</td>
+      <td>FL</td>
+      <td>63698</td>
+      <td>0</td>
+      <td>1.6838</td>
+      <td>1.9935</td>
+      <td>1.6838</td>
+      <td>1.9935</td>
+      <td>46</td>
+      <td>15</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>34205</td>
+      <td>FL</td>
+      <td>31946</td>
+      <td>0</td>
+      <td>1.7417</td>
+      <td>1.9727</td>
+      <td>1.7417</td>
+      <td>1.9727</td>
+      <td>35</td>
+      <td>16</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>92683</td>
+      <td>CA</td>
+      <td>89833</td>
+      <td>1</td>
+      <td>2.8481</td>
+      <td>2.9565</td>
+      <td>1.8481</td>
+      <td>1.9565</td>
+      <td>20</td>
+      <td>17</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>97501</td>
+      <td>OR</td>
+      <td>44670</td>
+      <td>1</td>
+      <td>2.8457</td>
+      <td>2.9527</td>
+      <td>1.8457</td>
+      <td>1.9527</td>
+      <td>21</td>
+      <td>18</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>28227</td>
+      <td>NC</td>
+      <td>60482</td>
+      <td>1</td>
+      <td>2.7862</td>
+      <td>2.9525</td>
+      <td>1.7862</td>
+      <td>1.9525</td>
+      <td>31</td>
+      <td>19</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>11235</td>
+      <td>NY</td>
+      <td>78558</td>
+      <td>0</td>
+      <td>1.7950</td>
+      <td>1.9419</td>
+      <td>1.7950</td>
+      <td>1.9419</td>
+      <td>28</td>
+      <td>20</td>
+      <td>none</td>
+    </tr>
+  </tbody>
+</table><h3>Original top 20 followed through removal</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>zcta</th>
+      <th>state</th>
+      <th>pop</th>
+      <th>actual</th>
+      <th>original_pred</th>
+      <th>no_food_pred</th>
+      <th>original_gap</th>
+      <th>no_food_gap</th>
+      <th>original_gap_rank</th>
+      <th>no_food_gap_rank</th>
+      <th>flags</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>85204</td>
+      <td>AZ</td>
+      <td>65155</td>
+      <td>0</td>
+      <td>2.8051</td>
+      <td>2.7199</td>
+      <td>2.8051</td>
+      <td>2.7199</td>
+      <td>1</td>
+      <td>3</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85008</td>
+      <td>AZ</td>
+      <td>59716</td>
+      <td>0</td>
+      <td>2.7015</td>
+      <td>2.8303</td>
+      <td>2.7015</td>
+      <td>2.8303</td>
+      <td>2</td>
+      <td>2</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>08701</td>
+      <td>NJ</td>
+      <td>139149</td>
+      <td>0</td>
+      <td>2.5732</td>
+      <td>3.0899</td>
+      <td>2.5732</td>
+      <td>3.0899</td>
+      <td>3</td>
+      <td>1</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>11219</td>
+      <td>NY</td>
+      <td>94196</td>
+      <td>0</td>
+      <td>2.4859</td>
+      <td>2.4763</td>
+      <td>2.4859</td>
+      <td>2.4763</td>
+      <td>4</td>
+      <td>6</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>92407</td>
+      <td>CA</td>
+      <td>71711</td>
+      <td>0</td>
+      <td>2.2613</td>
+      <td>2.7191</td>
+      <td>2.2613</td>
+      <td>2.7191</td>
+      <td>5</td>
+      <td>4</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>77074</td>
+      <td>TX</td>
+      <td>38660</td>
+      <td>0</td>
+      <td>2.1711</td>
+      <td>2.0032</td>
+      <td>2.1711</td>
+      <td>2.0032</td>
+      <td>6</td>
+      <td>14</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>30060</td>
+      <td>GA</td>
+      <td>38499</td>
+      <td>0</td>
+      <td>2.1661</td>
+      <td>2.2364</td>
+      <td>2.1661</td>
+      <td>2.2364</td>
+      <td>7</td>
+      <td>8</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>11746</td>
+      <td>NY</td>
+      <td>65747</td>
+      <td>0</td>
+      <td>2.1461</td>
+      <td>2.3726</td>
+      <td>2.1461</td>
+      <td>2.3726</td>
+      <td>8</td>
+      <td>7</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>95407</td>
+      <td>CA</td>
+      <td>42036</td>
+      <td>0</td>
+      <td>2.0209</td>
+      <td>2.5010</td>
+      <td>2.0209</td>
+      <td>2.5010</td>
+      <td>9</td>
+      <td>5</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>78213</td>
+      <td>TX</td>
+      <td>40526</td>
+      <td>0</td>
+      <td>1.9837</td>
+      <td>1.8820</td>
+      <td>1.9837</td>
+      <td>1.8820</td>
+      <td>10</td>
+      <td>27</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85365</td>
+      <td>AZ</td>
+      <td>54775</td>
+      <td>1</td>
+      <td>2.9796</td>
+      <td>3.1217</td>
+      <td>1.9796</td>
+      <td>2.1217</td>
+      <td>11</td>
+      <td>11</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>85029</td>
+      <td>AZ</td>
+      <td>49683</td>
+      <td>0</td>
+      <td>1.9789</td>
+      <td>2.0069</td>
+      <td>1.9789</td>
+      <td>2.0069</td>
+      <td>12</td>
+      <td>13</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>95112</td>
+      <td>CA</td>
+      <td>57373</td>
+      <td>0</td>
+      <td>1.9400</td>
+      <td>1.7230</td>
+      <td>1.9400</td>
+      <td>1.7230</td>
+      <td>13</td>
+      <td>42</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>85705</td>
+      <td>AZ</td>
+      <td>54700</td>
+      <td>1</td>
+      <td>2.9320</td>
+      <td>3.1037</td>
+      <td>1.9320</td>
+      <td>2.1037</td>
+      <td>14</td>
+      <td>12</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>54601</td>
+      <td>WI</td>
+      <td>50397</td>
+      <td>1</td>
+      <td>2.9286</td>
+      <td>2.9123</td>
+      <td>1.9286</td>
+      <td>1.9123</td>
+      <td>15</td>
+      <td>21</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>37042</td>
+      <td>TN</td>
+      <td>87652</td>
+      <td>1</td>
+      <td>2.9193</td>
+      <td>2.6698</td>
+      <td>1.9193</td>
+      <td>1.6698</td>
+      <td>16</td>
+      <td>47</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>78223</td>
+      <td>TX</td>
+      <td>58983</td>
+      <td>2</td>
+      <td>3.8704</td>
+      <td>3.4249</td>
+      <td>1.8704</td>
+      <td>1.4249</td>
+      <td>17</td>
+      <td>130</td>
+      <td>installation</td>
+    </tr>
+    <tr>
+      <td>06810</td>
+      <td>CT</td>
+      <td>55833</td>
+      <td>1</td>
+      <td>2.8597</td>
+      <td>2.9120</td>
+      <td>1.8597</td>
+      <td>1.9120</td>
+      <td>18</td>
+      <td>22</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>77380</td>
+      <td>TX</td>
+      <td>31369</td>
+      <td>1</td>
+      <td>2.8508</td>
+      <td>2.6505</td>
+      <td>1.8508</td>
+      <td>1.6505</td>
+      <td>19</td>
+      <td>50</td>
+      <td>none</td>
+    </tr>
+    <tr>
+      <td>92683</td>
+      <td>CA</td>
+      <td>89833</td>
+      <td>1</td>
+      <td>2.8481</td>
+      <td>2.9565</td>
+      <td>1.8481</td>
+      <td>1.9565</td>
+      <td>20</td>
+      <td>17</td>
+      <td>none</td>
+    </tr>
+  </tbody>
+</table><h3>Largest remaining predictors by held-out permutation loss</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>variant</th>
+      <th>feature</th>
+      <th>deviance_increase</th>
+      <th>positive_folds</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>with_neighbors</td>
+      <td>jobs_retail</td>
+      <td>0.9326</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>jobs_total</td>
+      <td>0.1186</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>pop</td>
+      <td>0.0522</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>households</td>
+      <td>0.0394</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>nbr_stores_0_3mi</td>
+      <td>0.0344</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>jobs_health</td>
+      <td>0.0173</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>density</td>
+      <td>0.0084</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>sh_bachelors_plus</td>
+      <td>0.0045</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>sh_commute_car</td>
+      <td>0.0042</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>median_hh_income_moe</td>
+      <td>0.0032</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>nbr_stores_3_5mi</td>
+      <td>0.0027</td>
+      <td>5.0000</td>
+    </tr>
+    <tr>
+      <td>with_neighbors</td>
+      <td>land_sqmi</td>
+      <td>0.0021</td>
+      <td>5.0000</td>
+    </tr>
+  </tbody>
+</table><h2>Claude independent re-score</h2><pre>{
+  &quot;without_neighbors&quot;: {
+    &quot;status&quot;: &quot;PASS: schema, unique keys, leading zeros, frozen folds, targets, finite positive predictions&quot;,
+    &quot;mean_poisson_deviance&quot;: 0.28121524018861505,
+    &quot;mae&quot;: 0.2253503408493288,
+    &quot;spearman&quot;: 0.7634448346105145,
+    &quot;pr_auc_has_store&quot;: 0.9218512643219418,
+    &quot;pr_auc_trapezoidal&quot;: 0.9218451405530655,
+    &quot;mean_actual&quot;: 0.45881408648540184,
+    &quot;mean_pred&quot;: 0.4555624129407419,
+    &quot;n&quot;: 29901,
+    &quot;by_fold&quot;: {
+      &quot;0&quot;: {
+        &quot;mean_poisson_deviance&quot;: 0.31237046011083885,
+        &quot;mae&quot;: 0.24999924165335696,
+        &quot;spearman&quot;: 0.7694082890940072,
+        &quot;pr_auc_has_store&quot;: 0.9203310251492329,
+        &quot;pr_auc_trapezoidal&quot;: 0.9203021145282615,
+        &quot;mean_actual&quot;: 0.4883271897489907,
+        &quot;mean_pred&quot;: 0.492355612460981,
+        &quot;n&quot;: 5697
+      },
+      &quot;1&quot;: {
+        &quot;mean_poisson_deviance&quot;: 0.32432810550795715,
+        &quot;mae&quot;: 0.2519267948363436,
+        &quot;spearman&quot;: 0.7696309292690665,
+        &quot;pr_auc_has_store&quot;: 0.9111767816907003,
+        &quot;pr_auc_trapezoidal&quot;: 0.9111513366474511,
+        &quot;mean_actual&quot;: 0.4962335216572505,
+        &quot;mean_pred&quot;: 0.5009837206148334,
+        &quot;n&quot;: 7434
+      },
+      &quot;2&quot;: {
+        &quot;mean_poisson_deviance&quot;: 0.2211994251942741,
+        &quot;mae&quot;: 0.19332462226950595,
+        &quot;spearman&quot;: 0.7769844007996645,
+        &quot;pr_auc_has_store&quot;: 0.9478594614792822,
+        &quot;pr_auc_trapezoidal&quot;: 0.9478258878521617,
+        &quot;mean_actual&quot;: 0.453695836873407,
+        &quot;mean_pred&quot;: 0.43536749156409404,
+        &quot;n&quot;: 5885
+      },
+      &quot;3&quot;: {
+        &quot;mean_poisson_deviance&quot;: 0.25638009515281435,
+        &quot;mae&quot;: 0.18514591518905268,
+        &quot;spearman&quot;: 0.7019180560018519,
+        &quot;pr_auc_has_store&quot;: 0.8952189777293206,
+        &quot;pr_auc_trapezoidal&quot;: 0.8951733055390825,
+        &quot;mean_actual&quot;: 0.3402356301320957,
+        &quot;mean_pred&quot;: 0.34957391054238324,
+        &quot;n&quot;: 5602
+      },
+      &quot;4&quot;: {
+        &quot;mean_poisson_deviance&quot;: 0.28014146109555316,
+        &quot;mae&quot;: 0.2396797748018383,
+        &quot;spearman&quot;: 0.7821332317429228,
+        &quot;pr_auc_has_store&quot;: 0.9318460403596333,
+        &quot;pr_auc_trapezoidal&quot;: 0.9318188510901578,
+        &quot;mean_actual&quot;: 0.5057732349044104,
+        &quot;mean_pred&quot;: 0.48685558799680473,
+        &quot;n&quot;: 5283
+      }
+    },
+    &quot;pearson_with_chatgpt&quot;: 0.9950047288736327,
+    &quot;spearman_with_chatgpt&quot;: 0.9751134967948621,
+    &quot;overlap&quot;: {
+      &quot;20&quot;: 14,
+      &quot;50&quot;: 37,
+      &quot;100&quot;: 80
+    },
+    &quot;input_sha256&quot;: &quot;da543d4fb8610a8288af7df48d025235ffc43a927e18eaa6c2d39f1d8e161b32&quot;
+  },
+  &quot;with_neighbors&quot;: {
+    &quot;status&quot;: &quot;PASS: schema, unique keys, leading zeros, frozen folds, targets, finite positive predictions&quot;,
+    &quot;mean_poisson_deviance&quot;: 0.27001875439544976,
+    &quot;mae&quot;: 0.21903568060761835,
+    &quot;spearman&quot;: 0.7685188359399977,
+    &quot;pr_auc_has_store&quot;: 0.9316556311435632,
+    &quot;pr_auc_trapezoidal&quot;: 0.931650538410872,
+    &quot;mean_actual&quot;: 0.45881408648540184,
+    &quot;mean_pred&quot;: 0.455113671518353,
+    &quot;n&quot;: 29901,
+    &quot;by_fold&quot;: {
+      &quot;0&quot;: {
+        &quot;mean_poisson_deviance&quot;: 0.3009008868082369,
+        &quot;mae&quot;: 0.2452018983167363,
+        &quot;spearman&quot;: 0.774793503369905,
+        &quot;pr_auc_has_store&quot;: 0.9286825420052907,
+        &quot;pr_auc_trapezoidal&quot;: 0.9286575076869327,
+        &quot;mean_actual&quot;: 0.4883271897489907,
+        &quot;mean_pred&quot;: 0.49730197731888004,
+        &quot;n&quot;: 5697
+      },
+      &quot;1&quot;: {
+        &quot;mean_poisson_deviance&quot;: 0.3133280125926429,
+        &quot;mae&quot;: 0.2454882597705564,
+        &quot;spearman&quot;: 0.7746947612386518,
+        &quot;pr_auc_has_store&quot;: 0.9197556211812289,
+        &quot;pr_auc_trapezoidal&quot;: 0.9197342619048525,
+        &quot;mean_actual&quot;: 0.4962335216572505,
+        &quot;mean_pred&quot;: 0.4987536106310233,
+        &quot;n&quot;: 7434
+      },
+      &quot;2&quot;: {
+        &quot;mean_poisson_deviance&quot;: 0.21009284512099394,
+        &quot;mae&quot;: 0.18602206690439513,
+        &quot;spearman&quot;: 0.7780879141399383,
+        &quot;pr_auc_has_store&quot;: 0.9560572426302443,
+        &quot;pr_auc_trapezoidal&quot;: 0.9560357051917043,
+        &quot;mean_actual&quot;: 0.453695836873407,
+        &quot;mean_pred&quot;: 0.43841628991579695,
+        &quot;n&quot;: 5885
+      },
+      &quot;3&quot;: {
+        &quot;mean_poisson_deviance&quot;: 0.2430844691066908,
+        &quot;mae&quot;: 0.17804238090084695,
+        &quot;spearman&quot;: 0.7075278354987522,
+        &quot;pr_auc_has_store&quot;: 0.9125983041438891,
+        &quot;pr_auc_trapezoidal&quot;: 0.9125602815707966,
+        &quot;mean_actual&quot;: 0.3402356301320957,
+        &quot;mean_pred&quot;: 0.34642798004133546,
+        &quot;n&quot;: 5602
+      },
+      &quot;4&quot;: {
+        &quot;mean_poisson_deviance&quot;: 0.2710888487498352,
+        &quot;mae&quot;: 0.23384017915289115,
+        &quot;spearman&quot;: 0.7869991321461527,
+        &quot;pr_auc_has_store&quot;: 0.9413239811254017,
+        &quot;pr_auc_trapezoidal&quot;: 0.9413021755796532,
+        &quot;mean_actual&quot;: 0.5057732349044104,
+        &quot;mean_pred&quot;: 0.48205958271958405,
+        &quot;n&quot;: 5283
+      }
+    },
+    &quot;pearson_with_chatgpt&quot;: 0.9947451475388136,
+    &quot;spearman_with_chatgpt&quot;: 0.9601227214973691,
+    &quot;overlap&quot;: {
+      &quot;20&quot;: 14,
+      &quot;50&quot;: 39,
+      &quot;100&quot;: 77
+    },
+    &quot;input_sha256&quot;: &quot;25214fae64212a2b3d0db46cdcd68350eb0eb941fec811fbd18e8326ad6b6913&quot;
+  }
+}</pre><h2>Protocol and limitations</h2><pre>{
+  &quot;change&quot;: &quot;remove only jobs_food_lodging; repeat original five-candidate, four-way inner state CV inside each frozen outer fold&quot;,
+  &quot;fixed_settings_control&quot;: &quot;also refit original per-fold settings after removal, to separate feature removal from retuning&quot;,
+  &quot;remaining_endogeneity&quot;: &quot;jobs_total and jobs_per_resident still include food/lodging employment; this is a single-feature sensitivity, not proof of eliminating all restaurant employment or reverse causation&quot;,
+  &quot;comparison_limit&quot;: &quot;reusing the established outer folds for a new sensitivity is exploratory; do not treat the best post-review score as a fresh blind-test result&quot;,
+  &quot;probability_limit&quot;: &quot;count predictions and Poisson tails do not estimate probability of a viable or profitable opening, or probability the gap is due to luck&quot;,
+  &quot;tier_limit&quot;: &quot;no opportunity thresholds or tiers are assigned or frozen by this run&quot;,
+  &quot;claude_code_review&quot;: &quot;Explicit feature lists exclude target/IDs/fold; imputation and scaling occur in outer-training pipelines. HistGradientBoosting internal stopping uses outer-training data. Fixed hyperparameters have no outer-fold search in supplied code. GLM coefficient explanations are not explanations of the boosted model. The stale-jobs subsection only rescored fresh rows; it did not refit without stale training states. CSV re-scoring does not prove the supplied code generated the supplied files; this run does not reproduce Claude training.&quot;,
+  &quot;source_sha256&quot;: {
+    &quot;model_round5.py&quot;: &quot;9b88447915c9a0b386919951c7fa0a407b94e04088727cca7b23b98c386fb8cd&quot;,
+    &quot;claude_model_full.py&quot;: &quot;e84d48623bda6644527a8f03bcafcef4926d671fa146685e976d6c6497d25203&quot;,
+    &quot;table&quot;: &quot;2a42a5c7af0ee329b572a185ce6d38faa62bffbf968a449d5ce55720aeb87103&quot;,
+    &quot;folds&quot;: &quot;ae33be8369241253c546af532a052c6e932f5cc9dda354a80af94ddcba26dafa&quot;
+  }
+}</pre></html>

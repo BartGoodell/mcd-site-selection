@@ -1,0 +1,26 @@
+{
+  "without_neighbors": {
+    "status": "PASS",
+    "rows": 29901,
+    "target_total": 13719,
+    "recomputed_metrics": {
+      "mean_poisson_deviance": 0.28088808284066896,
+      "mae": 0.22739608838886302,
+      "spearman": 0.7635974872900358,
+      "pr_auc_has_store": 0.9219885197491703
+    },
+    "flags_in_top20": 4
+  },
+  "with_neighbors": {
+    "status": "PASS",
+    "rows": 29901,
+    "target_total": 13719,
+    "recomputed_metrics": {
+      "mean_poisson_deviance": 0.2714246638171632,
+      "mae": 0.2218932381590415,
+      "spearman": 0.7682805108107347,
+      "pr_auc_has_store": 0.9314737472890299
+    },
+    "flags_in_top20": 4
+  }
+}
